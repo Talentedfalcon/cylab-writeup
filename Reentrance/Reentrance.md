@@ -1,4 +1,4 @@
-## Reentrace<br><small><small style="color : grey">Blockchain</small></small>
+## Reentrace<br>${\color{grey}\scriptsize Blockchain}$
 
 ### Description
 The lead developer at SecureBank Corp is back, and he's doubling down. After the last "incident," he claims he's patched the vault and created the ultimate, unhackable Ethereum contract. He's so confident, he's explicitly taunting the security team to try and break it.

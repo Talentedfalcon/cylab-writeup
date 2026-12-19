@@ -1,4 +1,4 @@
-## Heap Havoc<br><small><small style="color : grey">Binary Exploitation</small></small>
+## Heap Havoc<br>${\color{grey}\scriptsize Binary\ Exploitation}$
 
 ### Description
 A seemingly harmless program takes two names as arguments, but there's a catch. Each name is copied onto the heap without a length check, so overflowing one reaches whatever the allocator placed after it — and from there you can redirect execution to a hidden part of the binary that prints the flag. You can download the program file here

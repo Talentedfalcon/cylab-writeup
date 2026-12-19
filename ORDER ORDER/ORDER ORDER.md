@@ -1,4 +1,4 @@
-## ORDER ORDER<br><small><small style="color : grey">Web Exploitation</small></small>
+## ORDER ORDER<br>${\color{grey}\scriptsize Web\ Exploitation}$
 
 ### Description
 Can you try to get the flag from our website. I've prepared my queries everywhere! I think!
